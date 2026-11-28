@@ -1,3 +1,0 @@
-1) Pos=Pos
-2) Neg=Neg
-3) Neu=Neu
