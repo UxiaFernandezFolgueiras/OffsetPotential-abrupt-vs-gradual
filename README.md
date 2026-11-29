@@ -41,8 +41,6 @@ Each experiment folder includes a `Data/` folder with two subfolders (MATLAB `.m
 
 `RT_*` contains mean reaction times (ms) and `ERR_*` error rates (proportion), per participant (rows) and condition (columns). See each experiment's README for details.
 
-Individual averaged ERP and behavioral data, and trial-level behavioral data (Psychtoolbox output files) are also available at: https://osf.io/d26nk/
-
 ## Stimuli
 
 Emotional images belong to the EMSelec subset of the EmoMadrid database (Carretié et al., 2019): https://www.psicologiauam.es/CEACO/EmoMadrid.htm
