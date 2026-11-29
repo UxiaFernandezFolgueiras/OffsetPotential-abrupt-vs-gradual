@@ -33,11 +33,35 @@ Analysis scripts written in MATLAB (FieldTrip):
 ### Data/
 Data of the 44 participants, as MATLAB `.mat` files.
 
-- **Behavioral_data/**
-  - `RT_abrupt.mat`: variable `RT_abrupt`, 44 × 9 matrix of mean reaction times (ms), one row per participant and one column per condition (3 emotions × 3 durations).
-  - `ERR_abrupt.mat`: variable `ERR_abrupt`, 44 × 9 matrix of error rates (proportion), same layout as `RT_abrupt`.
-- **EEG_data/**
-  - `s1eeg.mat` … `s44eeg.mat`: one file per participant with the variable `average`, the individual averaged ERPs as a 64 channels × 615 time points × 9 conditions matrix (BioSemi 64-channel layout).
+#### EEG Data (`Data/EEG_data/`)
+Individual averaged ERP data are provided as one `.mat` file per participant (`s1eeg.mat` … `s44eeg.mat`). Each file contains the matrix `average`, a 3-D matrix with the following dimensions:
+
+- Dim 1 — channel (N<sub>channels</sub> = 64)
+- Dim 2 — time (N<sub>time</sub> = 615; from −200 to 1000 ms)
+- Dim 3 — condition (N<sub>conditions</sub> = 9)
+
+Conditions:
+
+1. Pos_125
+2. Neg_125
+3. Neu_125
+4. Pos_250
+5. Neg_250
+6. Neu_250
+7. Pos_500
+8. Neg_500
+9. Neu_500
+
+Channel labels (same for both experiments):
+
+```
+{'Fp1', 'AF7', 'AF3', 'F1', 'F3', 'F5', 'F7', 'FT7', 'FC5', 'FC3', 'FC1', 'C1', 'C3', 'C5', 'T7', 'TP7', 'CP5', 'CP3', 'CP1', 'P1', 'P3', 'P5', 'P7', 'P9', 'PO7', 'PO3', 'O1', 'Iz', 'Oz', 'POz', 'Pz', 'CPz', 'Fpz', 'Fp2', 'AF8', 'AF4', 'AFz', 'Fz', 'F2', 'F4', 'F6', 'F8', 'FT8', 'FC6', 'FC4', 'FC2', 'FCz', 'Cz', 'C2', 'C4', 'C6', 'T8', 'TP8', 'CP6', 'CP4', 'CP2', 'P2', 'P4', 'P6', 'P8', 'P10', 'PO8', 'PO4', 'O2'}
+```
+
+Please contact [uxia.fernandez@uam.es](mailto:uxia.fernandez@uam.es) for any questions or to request individual trial data.
+
+#### Behavioral Data (`Data/Behavioral_data/`)
+`RT_abrupt.mat` (mean reaction times, ms) and `ERR_abrupt.mat` (error rates, proportion): matrices of 44 participants × 9 conditions (Pos_125, Neg_125, Neu_125, Pos_250, Neg_250, Neu_250, Pos_500, Neg_500, Neu_500).
 
 
 ## Requirements

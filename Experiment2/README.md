@@ -34,11 +34,29 @@ Mass univariate analyses of the ERPs with LIMO EEG. `limo_e2_correr.m` runs the 
 ### Data/
 Data of the 42 participants, as MATLAB `.mat` files.
 
-- **Behavioral_data/**
-  - `RT_fade.mat`: variable `RT_fade`, 42 × 3 matrix of mean reaction times (ms), one row per participant and one column per condition (3 emotions).
-  - `ERR_fade.mat`: variable `ERR_fade`, 42 × 3 matrix of error rates (proportion), same layout as `RT_fade`.
-- **EEG_data/**
-  - `s1eeg.mat` … `s42eeg.mat`: one file per participant with the variable `average`, the individual averaged ERPs as a 64 channels × 563 time points × 3 conditions matrix (BioSemi 64-channel layout).
+#### EEG Data (`Data/EEG_data/`)
+Individual averaged ERP data are provided as one `.mat` file per participant (`s1eeg.mat` … `s42eeg.mat`). Each file contains the matrix `average`, a 3-D matrix with the following dimensions:
+
+- Dim 1 — channel (N<sub>channels</sub> = 64)
+- Dim 2 — time (N<sub>time</sub> = 563; from −200 to 900 ms)
+- Dim 3 — condition (N<sub>conditions</sub> = 3)
+
+Conditions:
+
+1. Pos
+2. Neg
+3. Neu
+
+Channel labels (same for both experiments):
+
+```
+{'Fp1', 'AF7', 'AF3', 'F1', 'F3', 'F5', 'F7', 'FT7', 'FC5', 'FC3', 'FC1', 'C1', 'C3', 'C5', 'T7', 'TP7', 'CP5', 'CP3', 'CP1', 'P1', 'P3', 'P5', 'P7', 'P9', 'PO7', 'PO3', 'O1', 'Iz', 'Oz', 'POz', 'Pz', 'CPz', 'Fpz', 'Fp2', 'AF8', 'AF4', 'AFz', 'Fz', 'F2', 'F4', 'F6', 'F8', 'FT8', 'FC6', 'FC4', 'FC2', 'FCz', 'Cz', 'C2', 'C4', 'C6', 'T8', 'TP8', 'CP6', 'CP4', 'CP2', 'P2', 'P4', 'P6', 'P8', 'P10', 'PO8', 'PO4', 'O2'}
+```
+
+Please contact [uxia.fernandez@uam.es](mailto:uxia.fernandez@uam.es) for any questions or to request individual trial data.
+
+#### Behavioral Data (`Data/Behavioral_data/`)
+`RT_fade.mat` (mean reaction times, ms) and `ERR_fade.mat` (error rates, proportion): matrices of 42 participants × 3 conditions (Pos, Neg, Neu).
 
 
 ## Requirements
