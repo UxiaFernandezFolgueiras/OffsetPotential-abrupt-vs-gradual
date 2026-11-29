@@ -18,7 +18,8 @@ eeglab nogui
 
 ruta_datos = 'U:\UAM\Experimentos\exotimes\exotimesEmo\análisis\datos\';   % carpetas S26 ... S70
 ruta_out   = 'C:\LIMO_exotimes\Exp1\sets_bids\';
-montaje    = 'U:\UAM\Experimentos\exotimes\revisionCortex\R3.2\MUA\biosemi64.xyz';
+montaje    = fullfile(fileparts(mfilename('fullpath')), 'biosemi64.xyz');   % en la misma carpeta que este script
+if ~exist(montaje, 'file'), error('No se encuentra el montaje: %s', montaje); end
 if ~isempty(dir(fullfile(ruta_out, 'sub-*')))
     error('Ya hay datos en %s: bórralos antes de exportar', ruta_out);
 end
