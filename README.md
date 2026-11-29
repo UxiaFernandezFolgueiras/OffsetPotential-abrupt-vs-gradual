@@ -21,13 +21,15 @@ OffsetPotential-abrupt-vs-gradual/
 │   └── Data/
 │       ├── Behavioral_data/  RT_fade.mat, ERR_fade.mat (42 participants)
 │       └── EEG_data/         s1eeg.mat … s42eeg.mat (individual averaged ERPs)
-└── ComparisonExp1Exp2/       Comparison between experiments
+├── ComparisonExp1Exp2/       Comparison between experiments
+└── Supplementary_Material.docx   Supplementary material of the article
 ```
 
 - `Experiment1/` and `Experiment2/`: stimulation (Psychtoolbox), preprocessing (FieldTrip) and ERP analyses (LIMO EEG) of each experiment, plus the data of each experiment in `Data/`. The fade-out of Experiment 2 is computed with `getaplha.m` and `easing.m` (circular ease-out function from the matlab-easing library).
 - `ComparisonExp1Exp2/`: comparison between experiments.
   - Behavior: aligned rank transform for the Experiment × Emotion mixed ANOVAs (`art_alinear_rangos.R`, input `anovaMixtoConducta.csv`; ANOVAs run in JASP).
   - Robustness of the behavioral results to the RT outlier criterion (`robustez_outliers.m`, output `behavioral_robustness_results.csv`).
+- `Supplementary_Material.docx`: supplementary material of the article (e.g., time course of the gradual fade-out in Experiment 2, Supplementary Figure S1 and Table S1).
 
 
 ## Data
