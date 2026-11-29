@@ -29,6 +29,7 @@ Analysis scripts written in MATLAB (FieldTrip):
   2. `limo_02_study_primer_nivel_exp1.m`: creates the EEGLAB STUDY (9 conditions: 3 emotions × 3 durations) and fits the first-level GLM (OLS) to each participant's single trials.
   3. `limo_07_por_duracion_exp1.m`: second-level analyses. For each duration, within its OP window (D125: 185–385 ms; D250: 310–510 ms; D500: 560–760 ms), tests the effect of Emotion and the three pairwise contrasts (two-level repeated-measures ANOVAs, equivalent to paired t-tests), with 1000 bootstraps and maximum-statistic correction.
   4. `limo_07b_resumen_por_duracion_alfa05.m`: re-evaluates the bootstrap results of the previous step at α = .05 (and at α = .05/3) without recomputing them.
+  - `biosemi64.xyz`: 3-D coordinates of the 64 BioSemi electrodes (same channel order as the data), used as the channel montage (`montaje`) in step 1.
 
 ### Data/
 Data of the 44 participants, as MATLAB `.mat` files.
